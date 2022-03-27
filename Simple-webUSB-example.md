@@ -15,6 +15,10 @@ Compress the the WebUSB folder into a .zip file.
 Add zip liberary.
 <br>
 <img width="682" alt="InstallLib_step2" src="https://user-images.githubusercontent.com/90865861/160262790-df415ce4-8a0e-400b-af98-7273deba0cef.png">
+<img width="950" alt="SAMDVersion_step1" src="https://user-images.githubusercontent.com/90865861/160262835-5d04d891-2556-4112-b878-a26856a0710e.png">
+
+<img width="794" alt="SAMDVersion_step2" src="https://user-images.githubusercontent.com/90865861/160262837-4ebf34ed-1998-4ab6-9c00-82a84dfd3f49.png">
+
 
 ### 3.Run the p5 sketch:
 https://editor.p5js.org/shawn/full/tQA-v09N_
