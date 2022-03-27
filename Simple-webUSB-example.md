@@ -5,8 +5,10 @@ https://github.com/ITPNYU/android-components_webUSB/tree/main/webUSB_SimpleExamp
 
 ### 2. Download and install the WebUSB library
 https://github.com/webusb/arduino
+**If using SAMD-Boards (ex. Nano 33 not), make sure it’s the version is 1.8.9.**
 
-If using SAMD-Boards (ex. Nano 33 not), make sure it’s the version is 1.8.9.
+Compress the the WebUSB folder into a .zip file.
+<img width="534" alt="InstallLib_step1" src="https://user-images.githubusercontent.com/78728992/160262625-89c4d2ba-58ba-4213-8f50-61ac8cbfb0ec.png">
 
 
 ### 3.Run the p5 sketch:
