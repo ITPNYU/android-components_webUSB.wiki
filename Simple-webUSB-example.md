@@ -18,7 +18,7 @@ Add zip liberary.
 <br>
 <img width="950" style="width: 150px;" alt="SAMDVersion_step1" src="https://user-images.githubusercontent.com/90865861/160262835-5d04d891-2556-4112-b878-a26856a0710e.png">
 
-<img width="794" style="width: 150px;" alt="SAMDVersion_step2" src="https://user-images.githubusercontent.com/90865861/160262837-4ebf34ed-1998-4ab6-9c00-82a84dfd3f49.png">
+<img width="794" style="max-width: 150px;" alt="SAMDVersion_step2" src="https://user-images.githubusercontent.com/90865861/160262837-4ebf34ed-1998-4ab6-9c00-82a84dfd3f49.png">
 
 
 ### 3.Run the p5 sketch:
