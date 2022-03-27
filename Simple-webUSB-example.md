@@ -14,7 +14,7 @@ Add zip liberary.
 <br>
 <img width="682"  alt="InstallLib_step2" src="https://user-images.githubusercontent.com/90865861/160262790-df415ce4-8a0e-400b-af98-7273deba0cef.png">
 <br>
-**If using SAMD-Boards (ex. Nano 33 not), make sure it’s the version is 1.8.9.**
+**If using SAMD-Boards (ex. Nano 33 iot), make sure it’s the version is 1.8.9.**
 <br>
 <img width="950"  alt="SAMDVersion_step1" src="https://user-images.githubusercontent.com/90865861/160262835-5d04d891-2556-4112-b878-a26856a0710e.png">
 
